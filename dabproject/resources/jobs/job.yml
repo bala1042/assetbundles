@@ -9,7 +9,15 @@ resources:
             base_parameters:
               catalog_name: ${var.catalog_name:}
             source: WORKSPACE
+        - environment_key: Default
+          notebook_task:
+            notebook_path: /Workspace/Users/balareddy8312@gmail.com/DbAcademy/empty-notebook
+          task_key: gitpath_notebook
       queue:
         enabled: true
       performance_target: PERFORMANCE_OPTIMIZED
+      environments:
+        - environment_key: Default
+          spec:
+            environment_version: "6"
 #      parent_path: /Workspace/Users/balareddy8312@gmail.com
