@@ -1,0 +1,18 @@
+resources:
+  jobs:
+    Test_pipelines:
+      name: Test_pipelines
+      tasks:
+        - task_key: test_rask
+          notebook_task:
+            notebook_path: /Workspace/Users/balareddy8312@gmail.com/Emp_test_queries/employee_sample_df
+            source: WORKSPACE
+          environment_key: Default
+      queue:
+        enabled: true
+      environments:
+        - environment_key: Default
+          spec:
+            environment_version: "6"
+      performance_target: PERFORMANCE_OPTIMIZED
+      parent_path: /Workspace/Users/balareddy8312@gmail.com
